@@ -12,6 +12,7 @@ php - www.php.net
 
 Thank you for choosing to download Acilos, private social valet. We appreciate your support.
 
+# Getting Started
 To get started using the app there a few requirements and steps. You will need to install the following:
 1) Apache/HTTPD - apt-get install apache/httpd
 
