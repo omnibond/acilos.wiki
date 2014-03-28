@@ -1,4 +1,5 @@
-[Acilos homepage](http://www.acilos.com) - This app allows you to interact with social networks. Acilos can run locally or in the cloud and is accessible via desktop and mobile with a responsive interface. Thank you for choosing to be a part of acilos, we appreciate your support.
+
+[Acilos](http://www.acilos.com), your private social valet - This app allows you to interact with social networks. Acilos can run locally or in the cloud and is accessible via desktop and mobile with a responsive interface. Thank you for choosing to be a part of acilos, we appreciate your support.
 
 # Getting Started
 To get started using the app there are few requirements and steps. You will need to install the following:
