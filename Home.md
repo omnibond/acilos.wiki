@@ -13,7 +13,7 @@ php - www.php.net
 Thank you for choosing to download Acilos, private social valet. We appreciate your support.
 
 To get started using the app there a few requirements and steps. You will need to install the following:
-1) Apache/HTTPD - apt-get install apache/httpd
+1) Apache/HTTPD - apt-get install apache/httpd `<br/>`
 2) PHP - apt-get install php
 3) Composer - https://getcomposer.org/doc/00-intro.md
 4) download the Acilos tarball/source from https://github.com/omnibond/acilos
