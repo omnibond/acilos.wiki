@@ -1,16 +1,4 @@
-acilos, your personal social valet, allows you to interact with social networks.  acilos can run locally or in the cloud and is accessible via desktop and mobile with a responsive interface.  
-
-The application was developed by Omnibond.com and is built using the following other projects:
-elasticsearch — http://www.elasticsearch.org/download/
-dojo — http://download.dojotoolkit.org/
-dojo-mama — https://github.com/OpenClemson/dojo-mama
-twitter abraham client — https://github.com/abraham/twitteroauth
-nerve-tattoo es client — https://github.com/nervetattoo/elasticsearch
-d3 Data Driven Documents — http://d3js.org/
-php - www.php.net
-
-
-Thank you for choosing to download Acilos, private social valet. We appreciate your support.
+[acilos](www.acilos.com), your personal social valet. This app allows you to interact with social networks.  acilos can run locally or in the cloud and is accessible via desktop and mobile with a responsive interface. Thank you for choosing to be a part of acilos, we appreciate your support.
 
 # Getting Started
 To get started using the app there are few requirements and steps. You will need to install the following:
@@ -18,9 +6,9 @@ To get started using the app there are few requirements and steps. You will need
 
 2) PHP - apt-get install php
 
-3) Composer - https://getcomposer.org/doc/00-intro.md
+3) [Composer](https://getcomposer.org/doc/00-intro.md)
 
-4) download the Acilos tarball/source from https://github.com/omnibond/acilos
+4) Acilos [tarball](https://github.com/omnibond/acilos)
 
 5) untar/install in project code in a location so that the apache webroot points at PATH/acilos/src
 
