@@ -1,6 +1,9 @@
 [Acilos](http://www.acilos.com), your private social valet - This app allows you to interact with social networks. Acilos can run locally or in the cloud and is accessible via desktop and mobile with a responsive interface. Thank you for choosing to be a part of acilos, we appreciate your support.
 
 # Getting Started
+
+[Getting Started](http://www.acilos.com/getting-started/)
+
 To get started using the app there are few requirements and steps. You will need to install the following:
 
 1) Apache/HTTPD - `apt-get install apache` or `apt-get install httpd`
