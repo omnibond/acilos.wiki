@@ -28,3 +28,9 @@ Setting up apps is the most laborious part of the installation procedure and som
 
 # Amazon Instances
 Acilos is also available to install as an AMI from the Amazon AWS console that will launch the app on a t1.micro instance from your AWS Console. The Images are still in Beta and are updated frequently.
+
+Current Image on Amazon: 
+
+Name: AcilosBeta4
+ID: ami-8faabbe6
+Description: acilos beta 4 ready to run image
