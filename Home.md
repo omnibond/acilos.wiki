@@ -5,6 +5,7 @@
 [Getting Started](http://www.acilos.com/getting-started/)
 
 To get started using the app there are few requirements and steps. You will need to install the following:
+
 0) Java 1.6 - issues have been reported using 1.7 so for best results use `apt-get install openjdk-6-jdk`
 
 1) Apache/HTTPD - `apt-get install apache` or `apt-get install httpd`
