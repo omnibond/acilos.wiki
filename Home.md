@@ -8,15 +8,15 @@ To get started using the app there are few requirements and steps. You will need
 
 0) Java 1.6 - issues have been reported using 1.7 so for best results use `apt-get install openjdk-6-jdk`
 
-1) Apache/HTTPD - `apt-get install apache` or `apt-get install httpd`
+1) Apache/HTTPD - `apt-get install apache2` or `apt-get install httpd`
 
-2) Install PHP `apt-get install php`
+2) Install PHP and dependencies `apt-get install php5-cli` && `apt-get install php-curl`
 
-3) Download [Composer](https://getcomposer.org/doc/00-intro.md)
+3) Download and Install Composer [Linux/Unix/OSX](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx) [Windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 
-4) Download the acilos [tarball](https://github.com/omnibond/acilos)
+4) Download the acilos [tarball](https://github.com/omnibond/acilos/releases)
 
-5) Untar/install in project code in a location so that the apache webroot points at PATH/acilos/src
+5) Untar/install in project code in a location so that the apache document root points at PATH/acilos/src
 
 6) From the acilos directory, run - make install - to download other dependencies, including DojoToolkit, nerveTattoo ES Client, AWS-client, and others. 
 
